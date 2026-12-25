@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey all, I'm IronRaven80 ⚡
 
-<!--
-**IronRaven80/IronRaven80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer. One more refactor.
 
-Here are some ideas to get you started:
+> Howdy! AI engineer — fantasy books — Italian & Vietnamese speaker 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`Python & FastAPI` · `Swift & iOS` · `Go` · `OCaml` · `Lua`.
+
+**What do you do?**
+I'm a data engineer. Learning, building, repeating. Based in Nantes, France.
+
+**What are you working on right now?**
+Around Nantes, France; Building my dotfiles; Exploring databases.
+
+**What do you do outside of code?**
+Never far from astronomy. Trying to keep the plants alive.
+
+_Always happy to talk shop._
